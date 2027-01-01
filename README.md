@@ -1,19 +1,18 @@
 # Mini Scissor Jack
 
-A miniature scissor jack modeled in SolidWorks, with crossed arms and a screw-driven lifting mechanism.
+I modeled a small scissor jack in SolidWorks. Turning the screw moves the arms and raises or lowers the platform.
 
 ![Original SolidWorks screenshot](cover.png)
 
 ## Why I Built This
 
-I wanted to see how turning a screw could raise and lower a platform through a compact linkage. The project gave me practice fitting the arms and pivots together in a SolidWorks assembly.
+I wanted to see how a screw could lift a platform. I used this model to work out how the crossed arms and pins fit together.
 
 ## Functions & Components
 
-- Crossed arms — Open and close to change the platform height.
-- Lead screw — Draws the linkage inward or pushes it apart as it turns.
-- Pivot pins — Connect the arms while letting them rotate.
-- Base and platform — Support the mechanism at the bottom and top.
+- The lead screw pulls the sides together or pushes them apart.
+- The crossed arms pivot on pins as the platform moves.
+- The base supports the jack and the top platform moves up and down.
 
 ## CAD files
 
@@ -27,8 +26,7 @@ I wanted to see how turning a screw could raise and lower a platform through a c
 
 ### Build status
 
-- CAD design. Physical fit and operation have not been verified.
-- Overall size is 256 × 153 × 76 mm. The design has no tested load rating.
+The model measures 256 × 153 × 76 mm. I haven't tested the fit, motion, or how much weight it can hold.
 
 ### Hack Club Phantom
 
