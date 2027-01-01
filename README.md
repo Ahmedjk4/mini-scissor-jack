@@ -1,22 +1,35 @@
 # Mini Scissor Jack
 
-A mini scissor jack designed for 3D printing.
+A miniature scissor jack modeled in SolidWorks, with crossed arms and a screw-driven lifting mechanism.
 
 ![Original SolidWorks screenshot](cover.png)
 
+## Why I Built This
+
+I wanted to see how turning a screw could raise and lower a platform through a compact linkage. The project gave me practice fitting the arms and pivots together in a SolidWorks assembly.
+
+## Functions & Components
+
+- Crossed arms — Open and close to change the platform height.
+- Lead screw — Draws the linkage inward or pushes it apart as it turns.
+- Pivot pins — Connect the arms while letting them rotate.
+- Base and platform — Support the mechanism at the bottom and top.
+
 ## CAD files
 
-- [SolidWorks source and part STL exports](mini-scissor-jack-cad.zip)
-- [Assembly STL preview](assembly-preview.stl)
+- [Editable SolidWorks assembly and parts](SolidWorks/)
+- [STL exports](STL/)
+- [STEP export status](STEP/)
+- [Interactive assembly preview](assembly-preview.stl)
 - [Part quantities](parts.csv)
 - [Build journal](JOURNAL.md)
+- [Printables model](https://www.printables.com/model/1962659-mini-scissor-jack)
 
-1. Extract the ZIP.
-2. Open `SolidWorks/Build project.SLDASM` with the source parts beside it.
-3. The individual mesh exports are in `STL/`.
+### Build status
 
-## Build status
+- CAD design. Physical fit and operation have not been verified.
+- Overall size is 256 × 153 × 76 mm. The design has no tested load rating.
 
-- CAD design. Unprinted. Physical fit and operation untested.
-- Overall size: 256 × 153 × 76 mm (assembly STL).
-- No rated load or physical performance data.
+### Hack Club Phantom
+
+This README was revised with AI assistance.
