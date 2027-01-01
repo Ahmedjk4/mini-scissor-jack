@@ -19,7 +19,7 @@ I wanted to see how turning a screw could raise and lower a platform through a c
 
 - [Editable SolidWorks assembly and parts](SolidWorks/)
 - [STL exports](STL/)
-- [STEP export status](STEP/)
+- [STEP assembly and parts](STEP/)
 - [Interactive assembly preview](assembly-preview.stl)
 - [Part quantities](parts.csv)
 - [Build journal](JOURNAL.md)
